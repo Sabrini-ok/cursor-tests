@@ -1,0 +1,101 @@
+:root {
+  --deep-blue: #0b1f6b;
+  --blue: #2c5bff;
+  --sky: #8fd3ff;
+  --pink: #f5b7c6;
+  --sun: #f9e24c;
+  --peach: #f7c799;
+  --cream: #fff4e8;
+  --teal: #5bc6b3;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Space Grotesk", system-ui, -apple-system, sans-serif;
+  background: var(--deep-blue);
+  color: var(--cream);
+  min-height: 100vh;
+}
+
+#three-wrapper {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+}
+
+#three-canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+#cursor-aura {
+  position: fixed;
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 0 30px rgba(249, 226, 76, 0.35);
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+  mix-blend-mode: screen;
+}
+
+#scroll {
+  position: relative;
+  z-index: 1;
+}
+
+.scene {
+  min-height: 160vh;
+  padding: 10vh 8vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.scene-title {
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-weight: 600;
+  font-size: clamp(1rem, 1.2vw + 1rem, 2rem);
+  padding: 1.5rem 2.5rem;
+  border: 2px solid var(--blue);
+  color: var(--cream);
+  background: rgba(11, 31, 107, 0.35);
+  backdrop-filter: blur(2px);
+}
+
+.cta {
+  margin-top: 4rem;
+  padding: 0.9rem 2.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  font-size: 0.9rem;
+  border: 2px solid var(--sun);
+  color: var(--sun);
+  background: rgba(255, 244, 232, 0.08);
+  display: inline-block;
+}
+
+@media (max-width: 768px) {
+  .scene {
+    min-height: 140vh;
+    padding: 12vh 6vw;
+  }
+
+  .scene-title {
+    letter-spacing: 0.12em;
+    padding: 1rem 1.4rem;
+  }
+
+  #cursor-aura {
+    display: none;
+  }
+}

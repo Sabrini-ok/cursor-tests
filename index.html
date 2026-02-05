@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Genesis Scroll</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="three-wrapper">
+      <canvas id="three-canvas"></canvas>
+    </div>
+
+    <div id="cursor-aura" aria-hidden="true"></div>
+
+    <main id="scroll">
+      <section class="scene" data-scene="1">
+        <div class="scene-title">PRIMA DEL TEMPO: IL BLU INFINITO.</div>
+      </section>
+      <section class="scene" data-scene="2">
+        <div class="scene-title">LA LUCE ESPLODE, NASCE TUTTO.</div>
+      </section>
+      <section class="scene" data-scene="3">
+        <div class="scene-title">DALLA GALASSIA ALLA TERRA.</div>
+      </section>
+      <section class="scene" data-scene="4">
+        <div class="scene-title">SOTTO L'ACQUA, LA VITA RESPIRA.</div>
+      </section>
+      <section class="scene" data-scene="5">
+        <div class="scene-title">L'EVOLUZIONE SI SOLLEVA.</div>
+      </section>
+      <section class="scene" data-scene="6">
+        <div class="scene-title">DALLE CELLULE AL VOLO.</div>
+      </section>
+      <section class="scene" data-scene="7">
+        <div class="scene-title">TUTTO DIVENTA LUCE.</div>
+        <div class="cta">VIEW BEYOND</div>
+      </section>
+    </main>
+
+    <script src="https://unpkg.com/three@0.159.0/build/three.min.js"></script>
+    <script src="https://unpkg.com/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://unpkg.com/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>
